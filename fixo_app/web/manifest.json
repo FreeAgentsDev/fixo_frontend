@@ -1,0 +1,9 @@
+{
+    "name": "FIXO",
+    "short_name": "FIXO",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F8FAFC",
+    "theme_color": "#0F766E",
+    "description": "Tu mecánico digital 24/7 - Simply Smart Car Care"
+}
